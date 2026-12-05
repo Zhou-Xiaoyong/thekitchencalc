@@ -11,7 +11,7 @@ category: "Holiday"
 
 Roll an 890-gram batch into a 12-by-18-inch rectangle, roll it up from the long side, and you have an 18-inch log. Cut at 1½ inches and the count is twelve, which is what a 9x13 pan holds in three rows of four. Bake 25 to 28 minutes at 350°F to 190°F in the middle roll. Christmas breakfast lands before the second pot of coffee.
 
-The pan is the part people get wrong. Not the dough, not the glaze.
+The pan is the part people get wrong. Not the dough, not the filling.
 
 ## A 9x13 Takes Three Rows of Four
 
@@ -48,6 +48,7 @@ Weigh the flour rather than scooping it. Cup measures swing by 15 percent betwee
 That totals 892 grams, which rounds to 890. Divide by twelve and each roll is 74 grams before filling. The filling adds 167 grams: ½ cup (100 g) packed brown sugar, 1½ tablespoons cinnamon, 4 tablespoons soft butter. A third of it falls out on the counter when you roll. Sweep it back in. Rolls that lose their sugar taste like bread.
 
 Two pans of twelve need 1,780 grams, which is exactly two recipes: 8 cups of flour, 2 eggs, 2 cups of milk, no half stick of butter left over. The [recipe servings calculator](/recipe-servings-calculator/) handles the case that does not land on a whole recipe, a pan of nine for a smaller household.
+
 Yeast is the one ingredient that does not scale politely. Two recipes need 14 grams of instant yeast and a packet holds 7, so buy the jar. The [yeast calculator](/yeast-calculator/) converts between instant, active dry, and fresh.
 
 ## Christmas Morning Runs on One Rack
