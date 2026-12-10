@@ -25,7 +25,7 @@ const pages = [
   { url: "/coffee-ratio-calculator/", priority: "0.9", changefreq: "monthly", lastmod: DEFAULT_LASTMOD },
   { url: "/sourdough-calculator/", priority: "0.9", changefreq: "monthly", lastmod: DEFAULT_LASTMOD },
   { url: "/cooking-time-calculator/", priority: "0.9", changefreq: "monthly", lastmod: "2026-11-26" },
-  { url: "/holiday-meal-planner/", priority: "0.9", changefreq: "monthly", lastmod: "2026-11-25" },
+  { url: "/holiday-meal-planner/", priority: "0.9", changefreq: "monthly", lastmod: "2026-12-10" },
   { url: "/kitchen-measurement-converter/", priority: "0.9", changefreq: "monthly", lastmod: "2026-10-22" },
   { url: "/baking-pan-converter/", priority: "0.9", changefreq: "monthly", lastmod: "2026-12-05" },
   { url: "/oven-temperature-converter/", priority: "0.9", changefreq: "monthly", lastmod: DEFAULT_LASTMOD },
